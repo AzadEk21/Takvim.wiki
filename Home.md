@@ -2,18 +2,17 @@
 Bu wiki dökümanı, YazilimYapimi3 projesi hakkında ayrıntılı bilgiler içermektedir. Projede kullanılan kodların anlatımı, gereksinimler, yapılandırma talimatları ve diğer önemli bilgiler burada bulunmaktadır.
 
 ## İçerikler
-[Proje Tanımı](https://chat.openai.com/?model=text-davinci-002-render-sha#proje-tanimi)
+[Proje Tanımı]
 
-[Gereksinimler](https://chat.openai.com/?model=text-davinci-002-render-sha#gereksinimler)
+[Gereksinimler]
 
-[Kurulum](https://chat.openai.com/?model=text-davinci-002-render-sha#kurulum)
+[Kurulum]
 
-[Kullanım](https://chat.openai.com/?model=text-davinci-002-render-sha#kullanim)
+[Kullanım]
 
-[KatContributor'lar](https://chat.openai.com/?model=text-davinci-002-render-sha#katkida-bulunanlar)
+[KatContributor'lar]
 
-[Lisans](https://chat.openai.com/?model=text-davinci-002-render-sha#lisans)
-
+[Lisans]
 ## Proje Tanımı
 YazilimYapimi3 projesi, bir kullanıcı kayıt ve giriş sistemi ile bir olay takvimi uygulamasını içermektedir. Kullanıcılar, kayıt formunu doldurarak sisteme kayıt olabilir ve ardından kullanıcı adı ve şifreleriyle sisteme giriş yapabilirler. Giriş yapan kullanıcılar, olay takvimine olaylar ekleyebilir, varolan olayları görüntüleyebilir ve düzenleyebilir. Ayrıca, kullanıcılara hatırlatıcılar sağlanır ve belirlenen tarih ve saatlerde kullanıcıya bildirim gönderilir.
 
