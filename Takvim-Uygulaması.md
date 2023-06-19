@@ -10,7 +10,7 @@ Bu wiki dökümanı, YazilimYapimi3 projesi hakkında ayrıntılı bilgiler içe
 
 [Kullanım](https://github.com/AzadEk21/Takvim/wiki/Takvim-Uygulaması#kullanım)
 
-[KatContributor'lar]https://github.com/AzadEk21/Takvim/wiki/Takvim-Uygulaması#katkıda-bulunanlar)
+[Katıkıda Bulunanlar](https://github.com/AzadEk21/Takvim/wiki/Takvim-Uygulaması#katkıda-bulunanlar)
 
 [Lisans](https://github.com/AzadEk21/Takvim/wiki/Takvim-Uygulaması#lisans)
 ## Proje Tanımı
