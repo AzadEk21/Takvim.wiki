@@ -1,4 +1,4 @@
-### Yazılım Yapımı 3 Projesi Wiki
+### Yazılım Yapımı 3 Projesi 
 Bu wiki dökümanı, YazilimYapimi3 projesi hakkında ayrıntılı bilgiler içermektedir. Projede kullanılan kodların anlatımı, gereksinimler, yapılandırma talimatları ve diğer önemli bilgiler burada bulunmaktadır.
 
 ## İçerikler
