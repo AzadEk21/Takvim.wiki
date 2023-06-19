@@ -1,1 +1,1 @@
-Welcome to the Takvim wiki!
+Takvim wikisine hoşgeldiniz!
