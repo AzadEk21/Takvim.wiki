@@ -2,17 +2,17 @@
 Bu wiki dökümanı, YazilimYapimi3 projesi hakkında ayrıntılı bilgiler içermektedir. Projede kullanılan kodların anlatımı, gereksinimler, yapılandırma talimatları ve diğer önemli bilgiler burada bulunmaktadır.
 
 ## İçerikler
-[Proje Tanımı]
+[Proje Tanımı](https://github.com/AzadEk21/Takvim/wiki#proje-tanımı)
 
-[Gereksinimler]
+[Gereksinimler](https://github.com/AzadEk21/Takvim/wiki#gereksinimler)
 
-[Kurulum]
+[Kurulum](https://github.com/AzadEk21/Takvim/wiki#kurulum)
 
-[Kullanım]
+[Kullanım](https://github.com/AzadEk21/Takvim/wiki#kullanım)
 
-[KatContributor'lar]
+[KatContributor'lar](https://github.com/AzadEk21/Takvim/wiki#katkıda-bulunanlar)
 
-[Lisans]
+[Lisans](https://github.com/AzadEk21/Takvim/wiki#lisans)
 ## Proje Tanımı
 YazilimYapimi3 projesi, bir kullanıcı kayıt ve giriş sistemi ile bir olay takvimi uygulamasını içermektedir. Kullanıcılar, kayıt formunu doldurarak sisteme kayıt olabilir ve ardından kullanıcı adı ve şifreleriyle sisteme giriş yapabilirler. Giriş yapan kullanıcılar, olay takvimine olaylar ekleyebilir, varolan olayları görüntüleyebilir ve düzenleyebilir. Ayrıca, kullanıcılara hatırlatıcılar sağlanır ve belirlenen tarih ve saatlerde kullanıcıya bildirim gönderilir.
 
